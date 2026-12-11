@@ -3,24 +3,7 @@
     window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
   const isFinePointer = () => window.matchMedia('(pointer: fine)').matches;
 
-  // 1. Scroll Progress Indicator Fallback
-  function initScrollProgressFallback() {
-    const progressBar = document.getElementById('scroll-progress');
-    if (!progressBar) return;
-
-    if (!CSS.supports('animation-timeline', 'scroll()') && prefersNoMotion()) {
-      const updateProgress = () => {
-        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-        const ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
-        progressBar.style.transform = `scaleX(${ratio})`;
-      };
-      updateProgress();
-      window.addEventListener('scroll', updateProgress, { passive: true });
-      window.addEventListener('resize', updateProgress);
-    }
-  }
-
-  // 2. Scroll Reveal & Timeline Progress Fallbacks
+  // 1. Scroll Reveal & Timeline Progress Fallbacks
   function initScrollRevealFallback() {
     const supportsViewTimeline = CSS.supports(
       '(animation-timeline: view()) and (animation-range: entry)'
@@ -350,7 +333,6 @@
     });
   }
 
-  initScrollProgressFallback();
   initScrollRevealFallback();
   initScrollspy();
   initTiltCards();
