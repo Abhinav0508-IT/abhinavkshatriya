@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#03060f">
+  <title>Abhinav Pramod Kshatriya — 3D Portfolio | Full-Stack, Mobile &amp; AI Architect</title>
+  <meta name="description" content="3D Scroll-Animated Portfolio of Abhinav Pramod Kshatriya — Full-Stack Software Developer, Mobile &amp; Web Architect, and Data Science &amp; AI Workflow Specialist in Pune, India.">
+  <meta property="og:title" content="Abhinav Pramod Kshatriya — 3D Portfolio">
+  <meta property="og:description" content="5+ Years of Experience in IT Software Development &amp; Training with a 10x AI-Accelerated Productivity Workflow using ChatGPT, Antigravity, VS Code, and GitHub.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Fixed Full-Screen Three.js 3D Dust Canvas -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <!-- Minimal Floating Top Bar -->
+  <header class="top-bar">
+    <a href="#hero" class="brand" aria-label="Abhinav Pramod Kshatriya — Top">
+      <span class="brand-mark" aria-hidden="true">AK</span>
+      <span class="brand-label">Abhinav Kshatriya</span>
+    </a>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#introduction">Intro</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="top-actions">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#projects">Projects Showcase</a></li>
+          <li><a href="#skills">Skills &amp; Tech Stack</a></li>
+          <li><a href="#experience">Experience Timeline</a></li>
+          <li><a href="#education">Education &amp; Certification</a></li>
+          <li><a href="#contact">Contact &amp; Personal Info</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 12-Column Editorial Scroll Layout Over Morphing 3D Dust -->
+  <main id="main-content" class="space-grid">
+
+    <!-- 1. Hero Header Block (Left Side: Cols 2–7, Empty Space on Right) -->
+    <section id="hero" class="grid-hero" tabindex="-1">
+      <div class="hero-panel">
+        <p class="eyebrow">Pune, Maharashtra, India &middot; 5+ Years Experience</p>
+        <h1>Abhinav Pramod Kshatriya</h1>
+        <p class="hero-role">
+          Full-Stack Software Developer | Mobile &amp; Web Architect | Data Science &amp; AI Workflow Specialist
+        </p>
+        <p class="hero-highlight">
+          <strong>5+ Years of Experience in IT Software Development &amp; Training</strong>, with a <strong>10x AI-Accelerated Productivity Workflow</strong> using <strong>ChatGPT</strong>, <strong>Antigravity</strong>, <strong>VS Code</strong>, and <strong>GitHub</strong>.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#projects" class="btn btn-primary">Explore Work &darr;</a>
+          <a href="mailto:abhinavkshatriya05@gmail.com" class="btn btn-secondary">Email Me</a>
+          <button type="button" class="btn btn-ghost copy-btn" data-copy="abhinavkshatriya05@gmail.com" data-label="email">Copy Email</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Editorial Quote -->
+    <blockquote class="space-quote reveal-on-scroll">
+      <p>Building mobile apps, real-time WebRTC systems &amp; AI-accelerated software at 10x velocity.</p>
+    </blockquote>
+
+    <!-- 3. Introduction Section (Left Side: Cols 2–7, Empty Space on Right) -->
+    <section id="introduction" class="space-card reveal-on-scroll" tabindex="-1">
+      <span class="section-tag">01 // Introduction</span>
+      <h2>About Me</h2>
+      <p>
+        Hello, I&rsquo;m <strong>Abhinav Pramod Kshatriya</strong> &mdash; a Full-Stack Software Developer, Mobile &amp; Web Architect, and Data Science &amp; AI Workflow Specialist based in <strong>Pune, Maharashtra, India</strong>.
+      </p>
+      <p>
+        With <strong>5+ Years of Experience in IT Software Development &amp; Training</strong>, my journey bridges deep technical mentorship and production software architecture. From 2021 to 2025 at the <strong>Institute of Advanced Network Technology (IANT), Pune</strong>, I trained cohorts in C, C++, R programming, Data Science, MySQL, and full-stack web engineering while leading sprints and assigning tasks to teams.
+      </p>
+      <p>
+        Today, as a Software Developer at <strong>HealthAlpha Private Limited</strong>, I architect end-to-end Android &amp; iOS mobile applications, multi-role clinical dashboards, WebRTC live video consultations, AI assistance software, and inventory systems &mdash; powered by a <strong>10x AI-Accelerated Productivity Workflow</strong> across <strong>ChatGPT</strong>, <strong>Antigravity</strong>, <strong>VS Code</strong>, and <strong>GitHub</strong>.
+      </p>
+    </section>
+
+    <!-- 4. Projects Showcase (Right Side: Cols 6–12, Empty Space on Left) -->
+    <section id="projects" class="space-card left reveal-on-scroll" tabindex="-1">
+      <span class="section-tag">02 // Interactive Showcase</span>
+      <h2>Projects at HealthAlpha Private Limited</h2>
+      <p class="section-intro">
+        Production systems architected across mobile platforms, clinical portals, real-time telemedicine, and AI automation. Click any card for architecture details.
+      </p>
+
+      <div class="projects-grid">
+        <article class="mini-card tilt-card reveal-on-scroll" style="--stagger: 0;">
+          <div class="mini-card-top">
+            <span class="mini-num">01</span>
+            <span class="mini-badge">Android &amp; iOS</span>
+          </div>
+          <h3>HealthAlpha (One-for-All Mobile App)</h3>
+          <p>Unified consumer healthcare application across Android &amp; iOS for consultations, diagnostics, bookings, and health records.</p>
+          <button type="button" class="card-action open-project-modal" data-project-id="healthalpha-main">Inspect Architecture &rarr;</button>
+        </article>
+
+        <article class="mini-card tilt-card reveal-on-scroll" style="--stagger: 1;">
+          <div class="mini-card-top">
+            <span class="mini-num">02</span>
+            <span class="mini-badge">Android &amp; iOS</span>
+          </div>
+          <h3>HealthAlpha Partners App</h3>
+          <p>Dedicated partner mobile app empowering doctors, clinics, and labs to manage live bookings and patient queues.</p>
+          <button type="button" class="card-action open-project-modal" data-project-id="healthalpha-partners">Inspect Architecture &rarr;</button>
+        </article>
+
+        <article class="mini-card tilt-card reveal-on-scroll" style="--stagger: 2;">
+          <div class="mini-card-top">
+            <span class="mini-num">03</span>
+            <span class="mini-badge">Web Dashboards</span>
+          </div>
+          <h3>Healthcare Dashboards</h3>
+          <p>Role-based web suite featuring the <strong>Doctor&rsquo;s Dashboard</strong>, <strong>Patient Dashboard</strong>, and <strong>Labs Dashboard</strong>.</p>
+          <button type="button" class="card-action open-project-modal" data-project-id="healthcare-dashboards">Inspect Architecture &rarr;</button>
+        </article>
+
+        <article class="mini-card tilt-card reveal-on-scroll" style="--stagger: 3;">
+          <div class="mini-card-top">
+            <span class="mini-num">04</span>
+            <span class="mini-badge">WebRTC</span>
+          </div>
+          <h3>Live Video Consultation</h3>
+          <p>Low-latency real-time doctor-patient video telemedicine built using <strong>WebRTC</strong> with resilient signaling.</p>
+          <button type="button" class="card-action open-project-modal" data-project-id="webrtc-video">Inspect Architecture &rarr;</button>
+        </article>
+
+        <article class="mini-card tilt-card reveal-on-scroll" style="--stagger: 4;">
+          <div class="mini-card-top">
+            <span class="mini-num">05</span>
+            <span class="mini-badge">AI &amp; Automation</span>
+          </div>
+          <h3>AI Assistant &amp; Company Assistance Software + Automated Tasks</h3>
+          <p>Intelligent internal assistance platform automating recurring operational tasks, reporting, and support workflows.</p>
+          <button type="button" class="card-action open-project-modal" data-project-id="ai-assistant">Inspect Architecture &rarr;</button>
+        </article>
+
+        <article class="mini-card tilt-card reveal-on-scroll" style="--stagger: 5;">
+          <div class="mini-card-top">
+            <span class="mini-num">06</span>
+            <span class="mini-badge">Operations</span>
+          </div>
+          <h3>Inventory Management System</h3>
+          <p>Structured stock control, batch monitoring, lab consumable tracking, low-stock alerts, and audit reporting.</p>
+          <button type="button" class="card-action open-project-modal" data-project-id="inventory-system">Inspect Architecture &rarr;</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Skills & Tech Stack Matrix (Left Side: Cols 2–7, Empty Space on Right) -->
+    <section id="skills" class="space-card reveal-on-scroll" tabindex="-1">
+      <span class="section-tag">03 // Tech Stack Matrix</span>
+      <h2>Skills &amp; Technologies</h2>
+
+      <div class="skills-filter-bar" role="group" aria-label="Filter skills by category">
+        <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-chip" data-filter="languages" aria-pressed="false">Languages &amp; Frameworks</button>
+        <button type="button" class="filter-chip" data-filter="mobile" aria-pressed="false">Mobile &amp; DB/OS</button>
+        <button type="button" class="filter-chip" data-filter="ai" aria-pressed="false">Data Science, AI &amp; Tools</button>
+        <button type="button" class="filter-chip" data-filter="leadership" aria-pressed="false">Leadership</button>
+      </div>
+
+      <div class="skills-groups">
+        <article class="skill-block tilt-card reveal-on-scroll" data-category="languages">
+          <h3>Languages &amp; Frameworks</h3>
+          <ul class="pill-list">
+            <li>React.js</li>
+            <li>Next.js</li>
+            <li>Angular</li>
+            <li>Three.js</li>
+            <li>Node.js</li>
+            <li>Python</li>
+            <li>C</li>
+            <li>C++</li>
+            <li>R Programming</li>
+            <li>JavaScript</li>
+            <li>Native JS</li>
+            <li>PHP</li>
+            <li>Ruby</li>
+            <li>.NET</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Bootstrap</li>
+          </ul>
+        </article>
+
+        <article class="skill-block tilt-card reveal-on-scroll" data-category="mobile">
+          <h3>Mobile &amp; Databases / OS</h3>
+          <ul class="pill-list">
+            <li>Android</li>
+            <li>Swift</li>
+            <li>MySQL</li>
+            <li>Linux OS</li>
+          </ul>
+        </article>
+
+        <article class="skill-block tilt-card reveal-on-scroll" data-category="ai">
+          <h3>Data Science, AI &amp; Tools</h3>
+          <ul class="pill-list">
+            <li>Data Science</li>
+            <li>WebRTC</li>
+            <li>AI Assistants</li>
+            <li>Automation</li>
+            <li>GitHub</li>
+            <li>VS Code</li>
+            <li>Antigravity</li>
+            <li>ChatGPT</li>
+          </ul>
+        </article>
+
+        <article class="skill-block tilt-card reveal-on-scroll" data-category="leadership">
+          <h3>Leadership</h3>
+          <ul class="pill-list">
+            <li>Team Leadership</li>
+            <li>Task Assignment to Teams</li>
+            <li>Mentoring &amp; Teamwork</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Experience Timeline (Right Side: Cols 6–12, Empty Space on Left) -->
+    <section id="experience" class="space-card left reveal-on-scroll" tabindex="-1">
+      <span class="section-tag">04 // Scroll-Driven Progression</span>
+      <h2>Work History</h2>
+
+      <div class="timeline" id="experience-timeline">
+        <div class="timeline-track" aria-hidden="true">
+          <div class="timeline-progress" id="timeline-progress"></div>
+        </div>
+
+        <article class="timeline-item reveal-on-scroll">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-meta">
+            <span class="timeline-date">2025 – Current</span>
+            <span class="timeline-loc">Pune</span>
+          </div>
+          <h3>Software Developer &mdash; HealthAlpha Private Limited, Pune</h3>
+          <p>
+            Architecting and delivering HealthAlpha (One-for-All Mobile App) and HealthAlpha Partners App (Android &amp; iOS), Doctor&rsquo;s/Patient/Labs Healthcare Dashboards, WebRTC Live Video Consultation, AI Assistant &amp; Company Assistance Software + Automated Tasks, and Inventory Management System.
+          </p>
+        </article>
+
+        <article class="timeline-item reveal-on-scroll">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-meta">
+            <span class="timeline-date">2022 – 2025</span>
+            <span class="timeline-loc">Pune</span>
+          </div>
+          <h3>Software Trainer &mdash; Institute of Advanced Network Technology (IANT), Pune</h3>
+          <p>
+            Trained in C, C++, R programming, Data Science, web/backend stacks, and assigned tasks to teams while mentoring learners through full project lifecycles.
+          </p>
+        </article>
+
+        <article class="timeline-item reveal-on-scroll">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-meta">
+            <span class="timeline-date">2021 – 2022</span>
+            <span class="timeline-loc">Pune</span>
+          </div>
+          <h3>Software Trainer Intern &mdash; Institute of Advanced Network Technology (IANT), Pune</h3>
+          <p>
+            Trained in C, C++, R programming, Data Science, core web/MySQL, and assigned group tasks across foundational programming labs.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Education & Certification (Left Side: Cols 2–7, Empty Space on Right) -->
+    <section id="education" class="space-card reveal-on-scroll" tabindex="-1">
+      <span class="section-tag">05 // Credentials</span>
+      <h2>Education &amp; Certification</h2>
+
+      <div class="edu-grid">
+        <article class="edu-item tilt-card reveal-on-scroll">
+          <span class="edu-year">2021</span>
+          <h3>B.Com</h3>
+          <p>AM College, Pune, Maharashtra</p>
+        </article>
+
+        <article class="edu-item tilt-card reveal-on-scroll edu-item--accent">
+          <span class="edu-year">2021</span>
+          <h3>Certified Software Programmer (CSP)</h3>
+          <p>Institute of Advanced Network Technology (IANT)</p>
+        </article>
+
+        <article class="edu-item tilt-card reveal-on-scroll">
+          <span class="edu-year">2017</span>
+          <h3>HSC</h3>
+          <p>St. Francis Xavier&rsquo;s Higher Secondary School, Siolim, Goa</p>
+        </article>
+
+        <article class="edu-item tilt-card reveal-on-scroll">
+          <span class="edu-year">2015</span>
+          <h3>SSC</h3>
+          <p>G.S. Amonkar Mahavidyalaya, Mapusa, Goa</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. Contact Section (Right Side: Cols 6–12, Empty Space on Left) -->
+    <section id="contact" class="space-card left reveal-on-scroll" tabindex="-1">
+      <span class="section-tag">06 // Direct Contact</span>
+      <h2>Connect With Me</h2>
+      <p class="section-intro">
+        Ready for Full-Stack Software Developer, Mobile &amp; Web Architect, and AI-Accelerated Engineering opportunities.
+      </p>
+
+      <div class="contact-actions">
+        <a href="mailto:abhinavkshatriya05@gmail.com" class="btn btn-primary">Email: abhinavkshatriya05@gmail.com</a>
+        <a href="tel:+918624094907" class="btn btn-secondary">Call: +91 8624094907</a>
+        <button type="button" class="btn btn-ghost copy-btn" data-copy="abhinavkshatriya05@gmail.com" data-label="email">Copy Email</button>
+        <button type="button" class="btn btn-ghost copy-btn" data-copy="+918624094907" data-label="phone number">Copy Phone</button>
+      </div>
+
+      <dl class="personal-grid" aria-label="Personal details">
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:abhinavkshatriya05@gmail.com">abhinavkshatriya05@gmail.com</a></dd>
+        </div>
+        <div>
+          <dt>Phone</dt>
+          <dd><a href="tel:+918624094907">+91 8624094907</a></dd>
+        </div>
+        <div>
+          <dt>Location</dt>
+          <dd>Pune, Maharashtra, India</dd>
+        </div>
+        <div>
+          <dt>Gender / DOB</dt>
+          <dd>Male &middot; DOB: 19 June 1999</dd>
+        </div>
+      </dl>
+    </section>
+
+  </main>
+
+  <!-- Full-Width Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">AK</span>
+        <div>
+          <strong>Abhinav Pramod Kshatriya</strong>
+          <p>Full-Stack Software Developer &middot; Pune, Maharashtra, India &middot; Male &middot; DOB: 19 June 1999</p>
+        </div>
+      </div>
+
+      <div class="footer-contact-links">
+        <a href="mailto:abhinavkshatriya05@gmail.com">abhinavkshatriya05@gmail.com</a>
+        <a href="tel:+918624094907">+91 8624094907</a>
+        <a href="https://github.com/Abhinav0508-IT" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#hero">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Inspector Modal -->
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-surface">
+      <div class="dialog-header">
+        <div>
+          <span id="dialog-badge" class="mini-badge"></span>
+          <h3 id="dialog-title" class="dialog-title"></h3>
+        </div>
+        <button type="button" id="dialog-close" class="btn-pill dialog-close" aria-label="Close project details">&times; Close</button>
+      </div>
+      <p id="dialog-summary" class="dialog-summary"></p>
+      <div class="dialog-section">
+        <h4>Key Engineering Deliverables</h4>
+        <ul id="dialog-deliverables" class="dialog-list"></ul>
+      </div>
+      <div class="dialog-section">
+        <h4>Tech Stack</h4>
+        <ul id="dialog-tags" class="pill-list"></ul>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script defer src="./js/three.min.js"></script>
+  <script defer src="./js/three-scene.js"></script>
+  <script defer src="./js/main.js"></script>
+</body>
+</html>
